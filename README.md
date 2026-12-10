@@ -47,6 +47,10 @@ src/
 tests/          node --test
 ```
 
+## Outro nicho, mesma base
+
+O [Serra Aurora](https://github.com/AdryannSilvaa/serra-aurora-hotel) ([no ar](https://adryannsilvaa.github.io/serra-aurora-hotel/)) é um site de hotel boutique feito com a mesma base: roteador, hooks e animações iguais, com outra identidade visual e outras regras de negócio (simulador de reserva).
+
 ## Rodando
 
 ```bash
