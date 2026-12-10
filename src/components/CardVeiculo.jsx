@@ -17,7 +17,7 @@ export default function CardVeiculo({ veiculo, atraso = 0 }) {
             loading="lazy"
           />
           <span className="card-tipo">{v.tipo}</span>
-          {v.km < 5000 && <span className="card-selo">Seminovo</span>}
+          {v.km < 5000 && <span className="card-selo">Baixa km</span>}
         </div>
         <div className="card-corpo">
           <span className="card-marca">{v.marca}</span>
