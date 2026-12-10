@@ -10,7 +10,7 @@
 Site institucional de uma concessionária **fictícia** de carros de luxo em São Paulo, feito em React.
 Visual preto, grafite e dourado, tipografia Playfair Display + Inter e animações suaves em todas as seções.
 
-![Página inicial](docs/home.png)
+![Página inicial](docs/home.jpg)
 
 ## Páginas
 
